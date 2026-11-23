@@ -1,31 +1,32 @@
 Programerski krožek na Gimnaziji Vič
 ====================================
 
-Povezava za prijavo 2025/26: `anketa <https://forms.gle/LwwfL6XFiPw1agJo6>`_.
-
 Discord strežnik za komunikacijo `link <https://discord.gg/SKaMh6QuPJ>`_.
 
-Krožek vodim Jakob Schrader (`jakob.schrader@guest.arnes.si
-<jakob.schrader@guest.arnes.si>`_).
+Krožek vodiva Yon Ploj (`delavnice@yon.si <delavnice@yon.si>`_) in Jakob
+Schrader (`jakob.schrader@guest.arnes.si <jakob.schrader@guest.arnes.si>`_).
 
-Jakob sem bivši dijak Gimnazije Vič in sem se programirati naučil tudi na tem
-krožku. V svojih srednješolskih letih sem veliko tekmovalno programiral in
-obiskal vrsto olimpijad. Trenutno študiram na Fakulteti za matematiko in fiziko
-v Ljubljani, programiranje pa sem v takšni ali drugačni obliki poučeval že
-preteklih 7 let.
+Yon je bivši dijak Gimnazije Ledina, trenutno pa zaključuje študij IŠRM
+(interdisciplinarni študij računalništva in matematike).
 
-Krožek v šolskem letu 2025/26 v prvem semestru poteka vsak torek, od 13.45 do
-16.15, in vsak četrtek, od 14:30 do 17:00. S krožkom začnemo 9. oktobra in 21.
-oktobra 2025.
+Jakob je bivši dijak Gimnazije Vič in se je programirati naučil tudi na tem
+krožku. V svojih srednješolskih letih je veliko tekmovalno programiral in
+obiskal vrsto olimpijad. Trenutno študira na Fakulteti za matematiko in fiziko
+v Ljubljani, programiranje pa je v takšni ali drugačni obliki poučeval že
+preteklih 8 let.
 
-Učimo se programiranja v Pythonu, C++-u in drugih jezikih, izdelovanja spletnih
-strani, izdelovanja računalniških igric, priprave na tekmovanja v Sloveniji in
-po svetu in zanimive in čudne matematike. Če je le mogoče, bom ustregel tudi
-vašim željam.
+Krožek v šolskem letu 2026/27 poteka vsak torek od 13.45 do 16.15 za začetno
+skupino in vsak ponedeljek, od 14:30 do 16:45 za nadaljevalno skupino. S
+krožkom smo začeli 16. novembra.
 
-Za začetno učenje jezika (kateregakoli se s kom že učimo) pa uporabljamo
-`rtk-putko <https://putka-rtk.acm.si/>`_ oz. bolj specifično naloge iz 'arhiv
-nalog -> OŠ priprave'.
+.. Učimo se programiranja v Pythonu, C++-u in drugih jezikih, izdelovanja spletnih
+.. strani, izdelovanja računalniških igric, priprave na tekmovanja v Sloveniji in
+.. po svetu in zanimive in čudne matematike. Če je le mogoče, bom ustregel tudi
+.. vašim željam.
+
+.. Za začetno učenje jezika (kateregakoli se s kom že učimo) pa uporabljamo
+.. `rtk-putko <https://putka-rtk.acm.si/>`_ oz. bolj specifično naloge iz 'arhiv
+.. nalog -> OŠ priprave'.
 
 Spodaj pa je učbenik, ki so ga spisale bivše vodje krožka in je lahko dober
 pripomoček pri učenju programiranja.
