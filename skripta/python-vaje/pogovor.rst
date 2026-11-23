@@ -20,14 +20,14 @@ vsa njegova sporočila.
 
 Primer zakodirane datoteke:
 
-.. code-block:: python
+.. code-block:: text
 
   ȱȱȔɁɕɟɧȔȱȱǾȺɝɦɧɨȕǾȱȱȔɂəɁɕɟɧȔȱȱǾȵȵɕɕɕȵȵȵǾȱȱȔɁȿȔȱȱǾɁɣɞəȔɧɤɣɦɣɗɝɠɣȔɞəȔɧɟɦɝɪɢɣɧɨȕǾɧɨɣɤǾ
   ȱȱȔȵȔȱȱǾɇɈɃɄǾȱȱȔɁɕɟɧȔȱȱǾȼəɞȠȔɨɣȔɞəȔɪəɠɝɟɕȔɧɟɦɝɪɢɣɧɨȕǾɂɝɟɣɠɝȔɢəȔɝɮɘɕɞȔɢɝɗəɧɕɦȢǾɧɨɣɤǾ
 
 Z geslom `500`  jo lahko odkodiramo v
 
-.. code-block:: python
+.. code-block:: text
 
   == Maks ==
   First!

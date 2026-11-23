@@ -154,6 +154,7 @@ celih števil, nekaj decimalnih števil in nekaj nizov znakov. Sezname iz drugih
 tipov dobimo s funkcijo ``list``.
 
 .. py:function:: list(objekt)
+ :no-index:
 
   Poskuša pretvoriti objekt v seznam. Objekt mora biti iterabilen, sicer
   funkcija vrže izjemo.
@@ -324,10 +325,12 @@ samoglasnike nadomesti z zvezdico.
       else:
           nov_niz = nov_niz + i
   print(nov_niz)
-  >>>
-  L*p p*zdr*v *n D*b*r d*n! K*k* s* *m*t*?
 
-Zadnji dve vrstici sta kopija tega, kar se pojavi, ko program izvedemo.
+Zgornji program izpiše:
+
+::
+
+  L*p p*zdr*v *n D*b*r d*n! K*k* s* *m*t*?
 
 Slovarji
 --------
@@ -339,6 +342,7 @@ Torej bolj formalno: kot *ključ* v slovarju lahko uporabimo katerikoli
 Slovarje lahko naredimo na veliko načinov.
 
 .. py:function:: dict(objekt)
+ :noindex: 
 
   Pretvori ``objekt`` v slovar. Objekt je lahko na primer seznam dvojic, drug
   slovar...
@@ -426,6 +430,7 @@ matematičnih operacij, kot so unija ``|``, presek ``&``, "je podmnožica" ``<=`
 ``^``.
 
 .. py:function:: set(objekt)
+ :no-index:
 
   Pretvori ``objekt`` v množico, če je to možno, sicer vrže izjemo. To pomeni,
   da se lahko vrsti red elementov premeša, duplikati pa se lahko odstranijo.
