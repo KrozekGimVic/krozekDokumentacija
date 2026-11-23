@@ -26,12 +26,10 @@ SUBMODULE_DOCS  = autodoc
 
 .PHONY: install cleaninstall autodoc help clean html dirhtml singlehtml pickle json htmlhelp qthelp devhelp epub latex latexpdf text man changes linkcheck doctest gettext
 
-install:
-	python -m venv .
-	bin/pip install -r requirements.txt
+install: venv
 
 cleaninstall:
-	rm -rf bin include lib
+	rm -rf venv
 
 autodoc: | venv
 	venv/bin/sphinx-apidoc $(SUBMODULE_NAME) -o $(SUBMODULE_DOCS) -ef
